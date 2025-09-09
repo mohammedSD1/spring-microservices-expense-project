@@ -1,0 +1,19 @@
+
+
+package com.ExpenseService.ExpenseService.VO;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+import lombok.AllArgsConstructor;
+
+/**
+ *
+ * @author Mohammed
+ */
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
+public class ResponseTemplateVO {
+    private Expense expense;
+    private User user;
+    
+}
